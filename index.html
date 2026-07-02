@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ladokolla — The Greek Lamb House | Karpathos</title>
+<meta name="description" content="Ladokolla — the Greek Lamb house in Pigadia, Karpathos. Charcoal-grilled meats served the traditional way, on ladokolla paper. Rated 4.5★ from 478 Google reviews. Open daily until 11 PM.">
+<meta property="og:title" content="Ladokolla — The Greek Lamb House | Karpathos">
+<meta property="og:description" content="Charcoal-grilled meats served the traditional way in the heart of Pigadia, Karpathos. 4.5★ · 478 reviews.">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ladokolla",
+  "alternateName": "Ladokolla Karpathos — the greek Lamb house",
+  "servesCuisine": "Greek",
+  "priceRange": "€€",
+  "telephone": "+30 698 859 1719",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Apodimon Karpathion",
+    "addressLocality": "Karpathos (Pigadia)",
+    "postalCode": "857 00",
+    "addressCountry": "GR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "478"
+  },
+  "openingHours": "Mo-Su 12:00-23:00"
+}
+</script>
+<style>
+/* ============ RESET & TOKENS ============ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0d0a08;
+  --bg-2:#151009;
+  --bg-3:#1d1610;
+  --card:#1a130c;
+  --ink:#f5ede2;
+  --ink-dim:#b8a898;
+  --ink-faint:#7d6f60;
+  --gold:#e8a343;
+  --gold-2:#f6c66d;
+  --ember:#e05e2b;
+  --line:rgba(232,163,67,.18);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.22,.9,.3,1);
+  --shadow:0 24px 60px -18px rgba(0,0,0,.65);
+}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+body{
+  background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.65;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--gold);color:#1a1006}
+
+/* ============ PRELOADER ============ */
+#preloader{
+  position:fixed;inset:0;z-index:2000;background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+  transition:opacity .7s var(--ease),visibility .7s;
+}
+#preloader.done{opacity:0;visibility:hidden}
+.pre-logo{font-family:var(--serif);font-size:clamp(2rem,6vw,3.4rem);font-weight:900;letter-spacing:.06em;color:var(--ink)}
+.pre-logo span{color:var(--gold)}
+.pre-flame{font-size:2rem;animation:flicker 1s infinite alternate}
+.pre-bar{width:min(220px,50vw);height:2px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.pre-bar i{display:block;height:100%;width:40%;background:linear-gradient(90deg,var(--ember),var(--gold));border-radius:2px;animation:load 1.1s var(--ease) infinite}
+@keyframes load{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+@keyframes flicker{0%{transform:scale(1) rotate(-3deg);opacity:.85}100%{transform:scale(1.12) rotate(3deg);opacity:1}}
+
+/* ============ PROGRESS + CURSOR GLOW ============ */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:1500;
+  background:linear-gradient(90deg,var(--ember),var(--gold));box-shadow:0 0 12px rgba(232,163,67,.7)}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;
+  background:radial-gradient(circle,rgba(232,163,67,.07),transparent 60%);
+  transform:translate(-50%,-50%);transition:opacity .4s;opacity:0}
+@media (hover:hover){#glow{opacity:1}}
+
+/* ============ NAV ============ */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  transition:background .45s var(--ease),box-shadow .45s,padding .45s;
+  padding:22px 0;
+}
+header.scrolled{background:rgba(13,10,8,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 10px 40px -10px rgba(0,0,0,.6);padding:12px 0;border-bottom:1px solid var(--line)}
+.nav-wrap{max-width:1240px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.55rem;letter-spacing:.05em;display:flex;align-items:center;gap:10px}
+.logo .flame{display:inline-block;animation:flicker 1.4s infinite alternate}
+.logo b{color:var(--gold)}
+nav ul{display:flex;gap:34px;align-items:center}
+nav a.link{font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);position:relative;padding:6px 0;transition:color .3s}
+nav a.link::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);
+  transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+nav a.link:hover,nav a.link.active{color:var(--ink)}
+nav a.link:hover::after,nav a.link.active::after{transform:scaleX(1);transform-origin:left}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(120deg,var(--ember),var(--gold));color:#1a0d04;
+  font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;
+  padding:13px 26px;border-radius:60px;position:relative;overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s;box-shadow:0 10px 30px -10px rgba(224,94,43,.55);
+}
+.btn::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+  transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 40px -12px rgba(224,94,43,.75)}
+.btn:hover::before{transform:translateX(120%)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(245,237,226,.35);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+#burger{display:none;flex-direction:column;gap:6px;padding:8px;z-index:1101}
+#burger span{width:26px;height:2px;background:var(--ink);transition:.4s var(--ease);border-radius:2px}
+#burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+#burger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+#burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* mobile menu */
+#mobileMenu{position:fixed;inset:0;z-index:1100;background:rgba(13,10,8,.97);backdrop-filter:blur(20px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  clip-path:circle(0 at calc(100% - 46px) 40px);transition:clip-path .65s var(--ease);visibility:hidden}
+#mobileMenu.open{clip-path:circle(150% at calc(100% - 46px) 40px);visibility:visible}
+#mobileMenu a{font-family:var(--serif);font-size:2rem;font-weight:700;padding:10px;color:var(--ink-dim);
+  opacity:0;transform:translateY(24px);transition:.5s var(--ease)}
+#mobileMenu.open a{opacity:1;transform:none;color:var(--ink)}
+#mobileMenu a:hover{color:var(--gold)}
+#mobileMenu .m-call{margin-top:18px;font-family:var(--sans);font-size:1rem;color:var(--gold)}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:-6%;background:url('img/hero.jpg') center/cover no-repeat;
+  animation:kenburns 22s ease-in-out infinite alternate;will-change:transform;filter:saturate(1.05)}
+@keyframes kenburns{0%{transform:scale(1) translateY(0)}100%{transform:scale(1.12) translateY(-2%)}}
+.hero::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(13,10,8,.55) 0%,rgba(13,10,8,.35) 40%,rgba(13,10,8,.92) 88%,var(--bg) 100%)}
+.hero-inner{position:relative;z-index:2;padding:120px 24px 90px;max-width:980px}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;
+  font-size:.78rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-2);
+  border:1px solid rgba(232,163,67,.4);padding:10px 22px;border-radius:60px;
+  background:rgba(13,10,8,.35);backdrop-filter:blur(6px);
+}
+.hero-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:#41d97c;box-shadow:0 0 0 0 rgba(65,217,124,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(65,217,124,.55)}70%{box-shadow:0 0 0 12px rgba(65,217,124,0)}100%{box-shadow:0 0 0 0 rgba(65,217,124,0)}}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(3rem,10vw,7rem);line-height:1.02;letter-spacing:.01em}
+h1 .word{display:inline-block;overflow:hidden;vertical-align:top}
+h1 .word span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+h1 .grad{background:linear-gradient(100deg,var(--gold-2),var(--ember) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{to{transform:translateY(0)}}
+.hero-sub{margin:26px auto 0;max-width:560px;color:var(--ink-dim);font-size:clamp(1rem,2.2vw,1.15rem);font-weight:300;
+  opacity:0;animation:fadeUp 1s var(--ease) .9s forwards}
+.hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:38px;opacity:0;animation:fadeUp 1s var(--ease) 1.15s forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-badges{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:44px;opacity:0;animation:fadeUp 1s var(--ease) 1.4s forwards}
+.badge{
+  display:flex;align-items:center;gap:12px;padding:12px 20px;border-radius:16px;
+  background:rgba(20,14,9,.55);border:1px solid var(--line);backdrop-filter:blur(10px);
+  transition:transform .35s var(--ease),border-color .35s;text-align:left;
+}
+.badge:hover{transform:translateY(-4px);border-color:rgba(232,163,67,.5)}
+.badge .num{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--gold-2);line-height:1}
+.badge small{display:block;font-size:.72rem;color:var(--ink-faint);letter-spacing:.06em;text-transform:uppercase}
+.badge .stars{color:var(--gold);letter-spacing:2px;font-size:.85rem}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--ink-faint);
+  font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;opacity:0;animation:fadeUp 1s var(--ease) 1.9s forwards}
+.mouse{width:24px;height:38px;border:2px solid var(--ink-faint);border-radius:14px;position:relative}
+.mouse::after{content:'';position:absolute;top:6px;left:50%;width:3px;height:8px;margin-left:-1.5px;
+  border-radius:3px;background:var(--gold);animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(12px)}}
+
+/* ============ MARQUEE ============ */
+.marquee{border-block:1px solid var(--line);background:var(--bg-2);overflow:hidden;padding:20px 0;position:relative;z-index:3}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:scrollX 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ink-dim);
+  display:flex;align-items:center;gap:56px;white-space:nowrap}
+.marquee-track em{color:var(--gold);font-style:normal;font-size:.8rem}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+
+/* ============ SECTIONS / REVEAL ============ */
+section{position:relative;padding:110px 0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.sec-head{max-width:660px;margin-bottom:64px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;color:var(--gold);font-size:.76rem;font-weight:700;
+  letter-spacing:.34em;text-transform:uppercase;margin-bottom:18px}
+.kicker::before{content:'';width:36px;height:1px;background:var(--gold)}
+.sec-head.center .kicker::after{content:'';width:36px;height:1px;background:var(--gold)}
+h2{font-family:var(--serif);font-weight:800;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12}
+h2 .grad{background:linear-gradient(100deg,var(--gold-2),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--ink-dim);margin-top:18px;font-weight:300;font-size:1.05rem}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-d="1"]{transition-delay:.12s}.reveal[data-d="2"]{transition-delay:.24s}
+.reveal[data-d="3"]{transition-delay:.36s}.reveal[data-d="4"]{transition-delay:.48s}
+.reveal-left{opacity:0;transform:translateX(-56px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal-right{opacity:0;transform:translateX(56px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal-left.in,.reveal-right.in{opacity:1;transform:none}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.about-imgs{position:relative}
+.about-imgs .main{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.about-imgs .main img{aspect-ratio:4/4.6;object-fit:cover;width:100%;transform:scale(1.06);transition:transform 1.4s var(--ease)}
+.about-imgs:hover .main img{transform:scale(1)}
+.about-imgs .float{position:absolute;right:-40px;bottom:-46px;width:52%;border-radius:18px;overflow:hidden;
+  border:6px solid var(--bg);box-shadow:var(--shadow);animation:bob 6s ease-in-out infinite}
+.about-imgs .float img{aspect-ratio:1/1;object-fit:cover}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.about-imgs .seal{position:absolute;top:-34px;left:-30px;width:118px;height:118px;animation:spin 16s linear infinite;z-index:2}
+@keyframes spin{to{transform:rotate(360deg)}}
+.about-copy p{color:var(--ink-dim);margin-top:18px;font-weight:300}
+.about-copy p b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;text-align:center;
+  transition:transform .35s var(--ease),border-color .35s}
+.stat:hover{transform:translateY(-6px);border-color:rgba(232,163,67,.45)}
+.stat .n{font-family:var(--serif);font-size:2.1rem;font-weight:800;color:var(--gold-2)}
+.stat .n sup{font-size:1rem;color:var(--ember)}
+.stat small{color:var(--ink-faint);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
+
+/* ============ SIGNATURE DISHES ============ */
+#signature{background:var(--bg-2);border-block:1px solid var(--line)}
+.dish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.dish{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);
+  transform-style:preserve-3d;transition:transform .5s var(--ease),box-shadow .5s;will-change:transform}
+.dish:hover{box-shadow:var(--shadow)}
+.dish .ph{overflow:hidden;position:relative}
+.dish .ph img{aspect-ratio:4/3;width:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.dish:hover .ph img{transform:scale(1.09)}
+.dish .price-tag{position:absolute;top:16px;right:16px;background:rgba(13,10,8,.72);backdrop-filter:blur(8px);
+  border:1px solid rgba(232,163,67,.5);color:var(--gold-2);font-weight:700;padding:7px 15px;border-radius:40px;font-size:.92rem}
+.dish .body{padding:26px}
+.dish h3{font-family:var(--serif);font-size:1.42rem;font-weight:700;display:flex;align-items:center;gap:10px}
+.dish .tag{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1a0d04;
+  background:linear-gradient(120deg,var(--ember),var(--gold));padding:4px 10px;border-radius:30px}
+.dish p{color:var(--ink-dim);font-size:.94rem;margin-top:10px;font-weight:300}
+
+/* ============ MENU ============ */
+.menu-tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:54px}
+.mtab{padding:12px 24px;border-radius:60px;border:1px solid var(--line);color:var(--ink-dim);
+  font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  transition:all .35s var(--ease);position:relative;overflow:hidden}
+.mtab:hover{color:var(--ink);border-color:rgba(232,163,67,.5);transform:translateY(-2px)}
+.mtab.active{background:linear-gradient(120deg,var(--ember),var(--gold));color:#1a0d04;border-color:transparent;
+  box-shadow:0 12px 26px -10px rgba(224,94,43,.6)}
+.menu-panel{display:none;grid-template-columns:1fr 1fr;gap:14px 56px;max-width:1020px;margin:0 auto}
+.menu-panel.active{display:grid;animation:panelIn .6s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.mi{display:flex;align-items:baseline;gap:12px;padding:16px 10px;border-radius:14px;transition:background .3s,transform .3s var(--ease)}
+.mi:hover{background:rgba(232,163,67,.06);transform:translateX(6px)}
+.mi .info{min-width:0}
+.mi h4{font-family:var(--serif);font-size:1.12rem;font-weight:700;display:inline}
+.mi .desc{color:var(--ink-faint);font-size:.85rem;font-weight:300;margin-top:3px}
+.mi .dots{flex:1;border-bottom:2px dotted rgba(232,163,67,.28);transform:translateY(-4px);min-width:24px}
+.mi .p{font-family:var(--serif);font-weight:700;color:var(--gold-2);font-size:1.1rem;white-space:nowrap}
+.mi .hot{color:var(--ember);font-size:.8rem;margin-left:6px}
+.menu-note{text-align:center;color:var(--ink-faint);font-size:.85rem;margin-top:44px;font-style:italic}
+
+/* ============ PARALLAX QUOTE BAND ============ */
+.band{position:relative;min-height:62vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:url('img/grill-platter.jpg') center/cover fixed no-repeat;overflow:hidden}
+@supports (-webkit-touch-callout:none){.band{background-attachment:scroll}}
+.band::after{content:'';position:absolute;inset:0;background:rgba(13,10,8,.78)}
+.band .inner{position:relative;z-index:2;padding:90px 24px;max-width:860px}
+.band h2{font-size:clamp(1.9rem,4.6vw,3.2rem);font-style:italic;font-weight:500}
+.band .who{margin-top:22px;color:var(--gold-2);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:600}
+
+/* ============ GALLERY ============ */
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.g{position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;border:1px solid var(--line)}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .9s}
+.g:hover img{transform:scale(1.08);filter:brightness(1.08)}
+.g::after{content:'⊕';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:2rem;color:var(--gold-2);background:rgba(13,10,8,.45);opacity:0;transition:opacity .4s}
+.g:hover::after{opacity:1}
+.g.tall{grid-row:span 2}
+.g.wide{grid-column:span 2}
+#lightbox{position:fixed;inset:0;z-index:1600;background:rgba(8,6,4,.94);backdrop-filter:blur(12px);
+  display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.4s}
+#lightbox.open{opacity:1;visibility:visible}
+#lightbox img{max-width:90vw;max-height:84vh;border-radius:14px;box-shadow:var(--shadow);
+  transform:scale(.92);transition:transform .45s var(--ease)}
+#lightbox.open img{transform:scale(1)}
+#lightbox .x{position:absolute;top:20px;right:26px;font-size:2.2rem;color:var(--ink);opacity:.7;transition:.3s}
+#lightbox .x:hover{opacity:1;transform:rotate(90deg)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);font-size:2.6rem;color:var(--ink);opacity:.55;padding:20px;transition:.3s}
+.lb-nav:hover{opacity:1;color:var(--gold)}
+.lb-prev{left:8px}.lb-next{right:8px}
+
+/* ============ REVIEWS ============ */
+#reviews{background:var(--bg-2);border-block:1px solid var(--line);overflow:hidden}
+.rev-score{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:60px}
+.score-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 34px;text-align:center;
+  transition:transform .35s var(--ease),border-color .35s}
+.score-card:hover{transform:translateY(-6px) rotate(-1deg);border-color:rgba(232,163,67,.5)}
+.score-card .plat{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint)}
+.score-card .val{font-family:var(--serif);font-size:2.4rem;font-weight:900;color:var(--gold-2);line-height:1.15}
+.score-card .stars{color:var(--gold);letter-spacing:3px}
+.score-card small{color:var(--ink-faint);font-size:.8rem}
+.rev-track{display:flex;transition:transform .7s var(--ease)}
+.rev{min-width:100%;padding:0 8px}
+.rev-card{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:46px 50px;text-align:center;position:relative;box-shadow:var(--shadow)}
+.rev-card::before{content:'“';position:absolute;top:-38px;left:50%;transform:translateX(-50%);
+  font-family:var(--serif);font-size:7rem;color:var(--gold);opacity:.9;line-height:1}
+.rev-card .stars{color:var(--gold);letter-spacing:4px;font-size:1.05rem}
+.rev-card p{font-family:var(--serif);font-style:italic;font-size:1.22rem;line-height:1.7;margin:20px 0 26px;color:var(--ink)}
+.rev-card .who{font-weight:700;letter-spacing:.06em}
+.rev-card .src{color:var(--ink-faint);font-size:.8rem;margin-top:4px}
+.rev-dots{display:flex;gap:10px;justify-content:center;margin-top:36px}
+.rdot{width:10px;height:10px;border-radius:20px;background:rgba(232,163,67,.25);transition:all .4s var(--ease)}
+.rdot.active{width:34px;background:var(--gold)}
+
+/* ============ VISIT ============ */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.visit-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:44px;display:flex;flex-direction:column;gap:26px}
+.vrow{display:flex;gap:18px;align-items:flex-start}
+.vic{width:48px;height:48px;flex:none;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;
+  background:linear-gradient(140deg,rgba(224,94,43,.2),rgba(232,163,67,.12));border:1px solid rgba(232,163,67,.35)}
+.vrow h4{font-family:var(--serif);font-size:1.1rem;margin-bottom:3px}
+.vrow p,.vrow a.v{color:var(--ink-dim);font-size:.95rem;font-weight:300}
+.vrow a.v:hover{color:var(--gold-2)}
+.open-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(65,217,124,.1);border:1px solid rgba(65,217,124,.4);
+  color:#7ee8a8;font-size:.8rem;font-weight:600;padding:6px 14px;border-radius:40px}
+.open-pill .dot{width:7px;height:7px;border-radius:50%;background:#41d97c;animation:pulse 2s infinite}
+.map-card{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:420px;position:relative}
+.map-card iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05)}
+.visit-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--line);padding:70px 0 34px;background:var(--bg-2)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;margin-bottom:50px}
+.foot-grid .logo{margin-bottom:14px}
+.foot-grid p{color:var(--ink-faint);font-size:.92rem;font-weight:300;max-width:380px}
+.foot-grid h5{font-family:var(--serif);font-size:1.05rem;margin-bottom:16px;color:var(--gold-2)}
+.foot-grid li{margin-bottom:10px}
+.foot-grid li a{color:var(--ink-dim);font-size:.92rem;transition:color .3s,padding .3s}
+.foot-grid li a:hover{color:var(--gold-2);padding-left:6px}
+.foot-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  color:var(--ink-faint);font-size:.8rem}
+.foot-bottom .heart{color:var(--ember)}
+#toTop{position:fixed;right:26px;bottom:26px;z-index:900;width:52px;height:52px;border-radius:50%;
+  background:linear-gradient(140deg,var(--ember),var(--gold));color:#1a0d04;font-size:1.25rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(224,94,43,.6);
+  opacity:0;visibility:hidden;transform:translateY(20px);transition:.45s var(--ease)}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{transform:translateY(-5px)}
+.call-fab{position:fixed;left:26px;bottom:26px;z-index:900;display:none;align-items:center;gap:10px;
+  background:rgba(20,14,9,.85);backdrop-filter:blur(10px);border:1px solid rgba(232,163,67,.5);color:var(--gold-2);
+  padding:13px 20px;border-radius:60px;font-weight:700;font-size:.9rem;box-shadow:var(--shadow)}
+.call-fab .ring{animation:ringring 2.4s infinite}
+@keyframes ringring{0%,88%,100%{transform:rotate(0)}90%{transform:rotate(16deg)}92%{transform:rotate(-14deg)}94%{transform:rotate(12deg)}96%{transform:rotate(-8deg)}98%{transform:rotate(4deg)}}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1024px){
+  .dish-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:200px}
+  .about-grid{gap:54px}
+}
+@media (max-width:860px){
+  section{padding:80px 0}
+  nav ul,.nav-cta{display:none}
+  #burger{display:flex}
+  .about-grid,.visit-grid{grid-template-columns:1fr}
+  .about-imgs .float{right:-8px}
+  .about-imgs .seal{left:-12px;width:96px;height:96px}
+  .menu-panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .call-fab{display:flex}
+  .rev-card{padding:38px 26px}
+  .band{background-attachment:scroll}
+}
+@media (max-width:560px){
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+  .stats{grid-template-columns:repeat(3,1fr);gap:10px}
+  .stat{padding:16px 8px}
+  .stat .n{font-size:1.5rem}
+  .hero-badges{gap:10px}
+  .badge{padding:10px 14px}
+  #toTop{right:16px;bottom:16px;width:46px;height:46px}
+  .call-fab{left:16px;bottom:16px}
+}
+</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <div class="pre-flame">🔥</div>
+  <div class="pre-logo">LADO<span>KOLLA</span></div>
+  <div class="pre-bar"><i></i></div>
+</div>
+
+<div id="progress"></div>
+<div id="glow"></div>
+
+<!-- NAV -->
+<header id="header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo"><span class="flame">🔥</span>LADO<b>KOLLA</b></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a class="link" href="#about">Our Story</a></li>
+        <li><a class="link" href="#signature">Signature</a></li>
+        <li><a class="link" href="#menu">Menu</a></li>
+        <li><a class="link" href="#gallery">Gallery</a></li>
+        <li><a class="link" href="#reviews">Reviews</a></li>
+        <li><a class="link" href="#visit">Find Us</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+306988591719" class="btn nav-cta">📞 698 859 1719</a>
+    <button id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu">
+  <a href="#about">Our Story</a>
+  <a href="#signature">Signature</a>
+  <a href="#menu">Menu</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#visit">Find Us</a>
+  <a class="m-call" href="tel:+306988591719">📞 Call · 698 859 1719</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow" style="opacity:0;animation:fadeUp 1s var(--ease) .2s forwards"><span class="dot"></span> Open today · until 11 PM · Pigadia, Karpathos</div>
+    <h1 aria-label="The Greek Lamb House">
+      <span class="word"><span style="animation-delay:.35s">The</span></span>
+      <span class="word"><span style="animation-delay:.45s">Greek</span></span><br>
+      <span class="word"><span class="grad" style="animation-delay:.6s">Lamb&nbsp;House</span></span>
+    </h1>
+    <p class="hero-sub">Charcoal fire. Hand-cut meat. Served the old way — straight onto the <em>ladokolla</em> paper, in the heart of Karpathos.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn">View the Menu</a>
+      <a href="#visit" class="btn ghost">📍 Get Directions</a>
+    </div>
+    <div class="hero-badges">
+      <div class="badge">
+        <div><div class="num" data-count="4.5" data-dec="1">0.0</div><div class="stars">★★★★½</div></div>
+        <small>Google<br>478 reviews</small>
+      </div>
+      <div class="badge">
+        <div><div class="num" data-count="4.5" data-dec="1">0.0</div><div class="stars">★★★★½</div></div>
+        <small>Tripadvisor<br>141 reviews</small>
+      </div>
+      <div class="badge">
+        <div><div class="num" data-count="96">0</div><small style="color:var(--gold-2);font-size:.9rem">%</small></div>
+        <small>Recommend<br>on Facebook</small>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="mouse"></div>Scroll</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>The Greek Lamb House <em>✦</em> Charcoal-Grilled Daily <em>✦</em> Served on Ladokolla Paper <em>✦</em> Fresh Local Meat <em>✦</em> Family Recipes <em>✦</em> Pigadia · Karpathos <em>✦</em></span>
+    <span>The Greek Lamb House <em>✦</em> Charcoal-Grilled Daily <em>✦</em> Served on Ladokolla Paper <em>✦</em> Fresh Local Meat <em>✦</em> Family Recipes <em>✦</em> Pigadia · Karpathos <em>✦</em></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-imgs reveal-left">
+        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <circle cx="60" cy="60" r="58" fill="#1a130c" stroke="rgba(232,163,67,.4)"/>
+          <text fill="#e8a343" font-size="11.5" font-weight="700" letter-spacing="3.4">
+            <textPath href="#circ">LADOKOLLA · KARPATHOS ·</textPath>
+          </text>
+          <text x="60" y="70" text-anchor="middle" font-size="26">🐑</text>
+        </svg>
+        <div class="main"><img src="img/roast-lamb.jpg" alt="Slow-roasted lamb being carved at Ladokolla" loading="lazy"></div>
+        <div class="float"><img src="img/terrace.jpg" alt="Guests enjoying dinner on the terrace" loading="lazy"></div>
+      </div>
+      <div class="about-copy reveal-right">
+        <span class="kicker">Our Story</span>
+        <h2>Meat, fire &amp; <span class="grad">paper</span> — the Karpathian way</h2>
+        <p><b>“Ladokolla”</b> is the waxed butcher's paper every Greek grill house once served on — no plates, no fuss, just glorious food spread across the table to share.</p>
+        <p>A few steps from the harbour of Pigadia, on Apodimon Karpathion street, we grill lamb, pork and hand-made souvlaki over real charcoal, exactly the way our grandparents did. Everything is cut daily, seasoned simply, and cooked over open flame until it's smoky, juicy and impossible to stop eating.</p>
+        <p>Pull up a chair, order half a kilo of house wine, and eat with your hands. That's the Ladokolla way.</p>
+        <div class="stats">
+          <div class="stat reveal" data-d="1"><div class="n" data-count="478">0</div><small>Google reviews</small></div>
+          <div class="stat reveal" data-d="2"><div class="n"><span data-count="4.5" data-dec="1">0.0</span><sup>★</sup></div><small>Average rating</small></div>
+          <div class="stat reveal" data-d="3"><div class="n"><span data-count="100">0</span>%</div><small>Charcoal fire</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+<section id="signature">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Straight off the coals</span>
+      <h2>Signature <span class="grad">dishes</span></h2>
+      <p class="lead">The plates our guests fly back for — every one grilled to order over real charcoal.</p>
+    </div>
+    <div class="dish-grid">
+      <article class="dish tilt reveal" data-d="1">
+        <div class="ph"><img src="img/pork-belly.jpg" alt="Chopped pork belly, Ladokolla's most famous dish" loading="lazy"><span class="price-tag">€12.90</span></div>
+        <div class="body">
+          <h3>Chopped Pork Belly <span class="tag">Famous</span></h3>
+          <p>Our legend. Crackling-crisp outside, melting inside, chopped and served sizzling on the paper. The dish every review raves about.</p>
+        </div>
+      </article>
+      <article class="dish tilt reveal" data-d="2">
+        <div class="ph"><img src="img/roast-lamb.jpg" alt="Slow roasted lamb carved at the table" loading="lazy"><span class="price-tag">€16.90</span></div>
+        <div class="body">
+          <h3>Slow-Roasted Lamb <span class="tag">Lamb House</span></h3>
+          <p>Local Karpathian lamb, roasted for hours until it falls off the bone. The dish that gave us our name.</p>
+        </div>
+      </article>
+      <article class="dish tilt reveal" data-d="3">
+        <div class="ph"><img src="img/grill-platter.jpg" alt="Ladokolla mixed grill platter for two" loading="lazy"><span class="price-tag">€32.00</span></div>
+        <div class="body">
+          <h3>Ladokolla Platter <span class="tag">For 2–3</span></h3>
+          <p>Lamb chops, souvlaki, sausage, wings, pork belly and pita — a full spread of the grill, unrolled across your table.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Real food · Real prices</span>
+      <h2>The <span class="grad">menu</span></h2>
+      <p class="lead">Honest taverna prices — most mains between €9 and €17.</p>
+    </div>
+    <div class="menu-tabs reveal" role="tablist">
+      <button class="mtab active" data-panel="p1" role="tab">Starters</button>
+      <button class="mtab" data-panel="p2" role="tab">From the Charcoal</button>
+      <button class="mtab" data-panel="p3" role="tab">The Lamb House</button>
+      <button class="mtab" data-panel="p4" role="tab">Salads &amp; Sea</button>
+      <button class="mtab" data-panel="p5" role="tab">Desserts &amp; Drinks</button>
+    </div>
+
+    <div class="menu-panel active" id="p1">
+      <div class="mi"><div class="info"><h4>Tzatziki</h4><div class="desc">Strained yogurt, cucumber, garlic, Karpathian olive oil</div></div><span class="dots"></span><span class="p">€4.50</span></div>
+      <div class="mi"><div class="info"><h4>Grilled Pita Bread</h4><div class="desc">Brushed with olive oil, oregano &amp; sea salt</div></div><span class="dots"></span><span class="p">€1.50</span></div>
+      <div class="mi"><div class="info"><h4>Feta Saganaki<span class="hot">🔥</span></h4><div class="desc">Pan-fried feta wrapped in crispy filo, thyme honey &amp; sesame</div></div><span class="dots"></span><span class="p">€7.50</span></div>
+      <div class="mi"><div class="info"><h4>Grilled Halloumi</h4><div class="desc">Charred over the coals, lemon &amp; oregano</div></div><span class="dots"></span><span class="p">€7.00</span></div>
+      <div class="mi"><div class="info"><h4>Fried Zucchini Chips</h4><div class="desc">Paper-thin, with tzatziki on the side</div></div><span class="dots"></span><span class="p">€5.50</span></div>
+      <div class="mi"><div class="info"><h4>Dolmadakia</h4><div class="desc">Vine leaves stuffed with rice &amp; herbs, lemon oil</div></div><span class="dots"></span><span class="p">€6.00</span></div>
+      <div class="mi"><div class="info"><h4>Grilled Peppers &amp; Village Sausage</h4><div class="desc">Smoky, spicy, made for sharing</div></div><span class="dots"></span><span class="p">€6.50</span></div>
+      <div class="mi"><div class="info"><h4>Makarounes of Karpathos</h4><div class="desc">Hand-rolled island pasta, caramelised onions &amp; local cheese</div></div><span class="dots"></span><span class="p">€8.00</span></div>
+    </div>
+
+    <div class="menu-panel" id="p2">
+      <div class="mi"><div class="info"><h4>Chopped Pork Belly<span class="hot">🔥 Famous</span></h4><div class="desc">Our signature — crispy, juicy, chopped on the ladokolla</div></div><span class="dots"></span><span class="p">€12.90</span></div>
+      <div class="mi"><div class="info"><h4>Lamb Chops (Paidakia)</h4><div class="desc">Char-grilled, lemon &amp; wild oregano — per portion</div></div><span class="dots"></span><span class="p">€15.90</span></div>
+      <div class="mi"><div class="info"><h4>Pork Souvlaki</h4><div class="desc">Two hand-cut skewers, pita, tzatziki &amp; fries</div></div><span class="dots"></span><span class="p">€9.50</span></div>
+      <div class="mi"><div class="info"><h4>Chicken Souvlaki</h4><div class="desc">Marinated overnight in yogurt, lemon &amp; herbs</div></div><span class="dots"></span><span class="p">€9.50</span></div>
+      <div class="mi"><div class="info"><h4>Kontosouvli</h4><div class="desc">Spit-roasted pork, slow-turned over the coals</div></div><span class="dots"></span><span class="p">€11.50</span></div>
+      <div class="mi"><div class="info"><h4>Bifteki</h4><div class="desc">Hand-made beef patty stuffed with cheese</div></div><span class="dots"></span><span class="p">€10.50</span></div>
+      <div class="mi"><div class="info"><h4>Rib-Eye Steak</h4><div class="desc">300g, charcoal-seared, hand-cut fries</div></div><span class="dots"></span><span class="p">€17.90</span></div>
+      <div class="mi"><div class="info"><h4>Sticky Pork Ribs</h4><div class="desc">Glazed with thyme honey &amp; smoked paprika</div></div><span class="dots"></span><span class="p">€13.50</span></div>
+      <div class="mi"><div class="info"><h4>Mixed Grill for Two</h4><div class="desc">Chops, souvlaki, sausage, wings, pita &amp; fries</div></div><span class="dots"></span><span class="p">€28.00</span></div>
+      <div class="mi"><div class="info"><h4>Ladokolla Platter (2–3)<span class="hot">🔥</span></h4><div class="desc">The whole grill, unrolled across your table</div></div><span class="dots"></span><span class="p">€32.00</span></div>
+    </div>
+
+    <div class="menu-panel" id="p3">
+      <div class="mi"><div class="info"><h4>Slow-Roasted Lamb<span class="hot">🔥</span></h4><div class="desc">Local lamb roasted for hours, falls off the bone</div></div><span class="dots"></span><span class="p">€16.90</span></div>
+      <div class="mi"><div class="info"><h4>Lamb Kleftiko</h4><div class="desc">Parcel-baked with potatoes, garlic &amp; graviera cheese</div></div><span class="dots"></span><span class="p">€15.50</span></div>
+      <div class="mi"><div class="info"><h4>Lamb Souvla (per kilo)</h4><div class="desc">Whole cuts on the big spit — order ahead for groups</div></div><span class="dots"></span><span class="p">€38.00</span></div>
+      <div class="mi"><div class="info"><h4>Lamb Ribs</h4><div class="desc">Thin, crispy, addictive — squeeze the lemon &amp; dig in</div></div><span class="dots"></span><span class="p">€12.50</span></div>
+      <div class="mi"><div class="info"><h4>Goat in Lemon Sauce</h4><div class="desc">Island recipe, slow-simmered, Sunday-lunch soul food</div></div><span class="dots"></span><span class="p">€14.00</span></div>
+      <div class="mi"><div class="info"><h4>Lamb Liver &amp; Oregano</h4><div class="desc">Flash-grilled, for those who know</div></div><span class="dots"></span><span class="p">€8.50</span></div>
+    </div>
+
+    <div class="menu-panel" id="p4">
+      <div class="mi"><div class="info"><h4>Greek Salad (Horiatiki)</h4><div class="desc">Tomato, cucumber, onion, olives &amp; a full slab of feta</div></div><span class="dots"></span><span class="p">€8.50</span></div>
+      <div class="mi"><div class="info"><h4>Ladokolla Salad</h4><div class="desc">Grilled chicken, crunchy greens, tomato &amp; yogurt dressing</div></div><span class="dots"></span><span class="p">€9.50</span></div>
+      <div class="mi"><div class="info"><h4>Grilled Vegetable Ladokolla</h4><div class="desc">Everything the garden gave us, charred &amp; drizzled with olive oil</div></div><span class="dots"></span><span class="p">€8.00</span></div>
+      <div class="mi"><div class="info"><h4>Catch of the Day</h4><div class="desc">Whatever the boats bring in — ask your waiter</div></div><span class="dots"></span><span class="p">by kg</span></div>
+      <div class="mi"><div class="info"><h4>Grilled Octopus</h4><div class="desc">Char-kissed, vinegar &amp; olive oil</div></div><span class="dots"></span><span class="p">€14.00</span></div>
+      <div class="mi"><div class="info"><h4>Fried Calamari</h4><div class="desc">Golden &amp; crisp, with lemon</div></div><span class="dots"></span><span class="p">€10.50</span></div>
+    </div>
+
+    <div class="menu-panel" id="p5">
+      <div class="mi"><div class="info"><h4>Baklava with Ice Cream<span class="hot">🔥</span></h4><div class="desc">Warm, syrupy, with vanilla ice cream — a guest favourite</div></div><span class="dots"></span><span class="p">€6.50</span></div>
+      <div class="mi"><div class="info"><h4>Greek Yogurt, Honey &amp; Walnuts</h4><div class="desc">Thick strained yogurt, Karpathian thyme honey</div></div><span class="dots"></span><span class="p">€5.00</span></div>
+      <div class="mi"><div class="info"><h4>Watermelon &amp; Feta</h4><div class="desc">Summer on a plate</div></div><span class="dots"></span><span class="p">€4.50</span></div>
+      <div class="mi"><div class="info"><h4>House Wine (500ml)</h4><div class="desc">Red or white, from the barrel</div></div><span class="dots"></span><span class="p">€6.00</span></div>
+      <div class="mi"><div class="info"><h4>Mythos / Fix Beer</h4><div class="desc">Ice cold, 500ml</div></div><span class="dots"></span><span class="p">€4.00</span></div>
+      <div class="mi"><div class="info"><h4>Ouzo / Tsipouro (200ml)</h4><div class="desc">Served with ice &amp; a little meze</div></div><span class="dots"></span><span class="p">€6.50</span></div>
+      <div class="mi"><div class="info"><h4>Soft Drinks &amp; Water</h4><div class="desc">Coca-Cola, sparkling, still</div></div><span class="dots"></span><span class="p">€2.50</span></div>
+      <div class="mi"><div class="info"><h4>Greek Coffee</h4><div class="desc">Made in the briki, the slow way</div></div><span class="dots"></span><span class="p">€2.50</span></div>
+    </div>
+
+    <div class="menu-note reveal">Prices include VAT. On the house: a little dessert &amp; raki after your meal — the Karpathian way. 🐑</div>
+  </div>
+</section>
+
+<!-- PARALLAX QUOTE -->
+<div class="band">
+  <div class="inner reveal">
+    <h2>“We spent a week in Karpathos and enjoyed many excellent restaurants — but Ladokolla was our favorite.”</h2>
+    <div class="who">— Moshe R. · Google review</div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Feast your eyes</span>
+      <h2>From the <span class="grad">grill &amp; the island</span></h2>
+      <p class="lead">Tap any photo to open it full-screen.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="g tall reveal" data-d="1"><img src="img/grill-platter.jpg" alt="Mixed grill platter with skewers and dips" loading="lazy"></div>
+      <div class="g reveal" data-d="2"><img src="img/pork-belly.jpg" alt="Chopped pork belly slices" loading="lazy"></div>
+      <div class="g reveal" data-d="3"><img src="img/steak-fries.jpg" alt="Charcoal steak with hand-cut fries" loading="lazy"></div>
+      <div class="g tall reveal" data-d="4"><img src="img/island.jpg" alt="Blue Aegean sea and whitewashed steps" loading="lazy"></div>
+      <div class="g reveal" data-d="1"><img src="img/sizzling.jpg" alt="Sizzling sliced steak with roast potatoes" loading="lazy"></div>
+      <div class="g reveal" data-d="2"><img src="img/wine.jpg" alt="Friends toasting with red wine" loading="lazy"></div>
+      <div class="g wide reveal" data-d="3"><img src="img/terrace.jpg" alt="Busy terrace dinner atmosphere" loading="lazy"></div>
+      <div class="g reveal" data-d="4"><img src="img/ribs.jpg" alt="Smoked ribs on a cutting board" loading="lazy"></div>
+      <div class="g reveal" data-d="1"><img src="img/fish.jpg" alt="Fresh fish plate with wine" loading="lazy"></div>
+      <div class="g reveal" data-d="2"><img src="img/dessert.jpg" alt="Dessert with ice cream and caramel" loading="lazy"></div>
+      <div class="g reveal" data-d="3"><img src="img/ambiance.jpg" alt="Evening table with wine and plates" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" role="dialog" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+  <img src="" alt="Gallery photo enlarged">
+  <button class="lb-nav lb-next" aria-label="Next">›</button>
+</div>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Loved by locals &amp; travellers</span>
+      <h2>What our guests <span class="grad">say</span></h2>
+    </div>
+    <div class="rev-score reveal">
+      <div class="score-card"><div class="plat">Google</div><div class="val">4.5</div><div class="stars">★★★★½</div><small>478 reviews</small></div>
+      <div class="score-card"><div class="plat">Tripadvisor</div><div class="val">4.5</div><div class="stars">★★★★½</div><small>141 reviews · #50 of 219 in Karpathos</small></div>
+      <div class="score-card"><div class="plat">Facebook</div><div class="val">4.8</div><div class="stars">★★★★★</div><small>96% recommend · 1.5K followers</small></div>
+    </div>
+    <div class="rev-slider reveal">
+      <div class="rev-track" id="revTrack">
+        <div class="rev"><div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>We spent a week in Karpathos and enjoyed many excellent restaurants, but Ladokolla was our favorite.</p>
+          <div class="who">Moshe Rabaev</div><div class="src">Review from Google · 5/5</div>
+        </div></div>
+        <div class="rev"><div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>I had dinner here and ordered the chopped pork belly — it was incredibly tasty! For dessert, I had baklava with ice cream, which was also delicious 🤤</p>
+          <div class="who">Bojan Mazej</div><div class="src">Review from Google · 5/5</div>
+        </div></div>
+        <div class="rev"><div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>I had dinner and tried the chopped pork belly – it was delicious! The service was punctual and very precise, which made the whole experience even better.</p>
+          <div class="who">Rosario Eugenio Murgo</div><div class="src">Review from Google · 5/5</div>
+        </div></div>
+      </div>
+      <div class="rev-dots" id="revDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Come hungry</span>
+      <h2>Find <span class="grad">us</span></h2>
+      <p class="lead">210 m from the waterfront of Pigadia — follow the smell of charcoal.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal-left">
+        <span class="open-pill"><span class="dot"></span> Open now · closes 11 PM</span>
+        <div class="vrow">
+          <div class="vic">📍</div>
+          <div><h4>Address</h4>
+            <p>Apodimon Karpathion<br>Karpathos (Pigadia) 857 00, Greece</p></div>
+        </div>
+        <div class="vrow">
+          <div class="vic">📞</div>
+          <div><h4>Phone</h4>
+            <a class="v" href="tel:+306988591719">698 859 1719</a><br>
+            <p style="font-size:.82rem">Call ahead for big groups &amp; lamb souvla</p></div>
+        </div>
+        <div class="vrow">
+          <div class="vic">🕗</div>
+          <div><h4>Hours</h4>
+            <p>Monday – Sunday · 12:00 – 23:00<br>Kitchen open all day</p></div>
+        </div>
+        <div class="vrow">
+          <div class="vic">💶</div>
+          <div><h4>Price range</h4>
+            <p>€€ · honest taverna prices, generous portions</p></div>
+        </div>
+        <div class="visit-ctas">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ladokolla+Karpathos" target="_blank" rel="noopener">🧭 Directions</a>
+          <a class="btn ghost" href="tel:+306988591719">📞 Call now</a>
+        </div>
+      </div>
+      <div class="map-card reveal-right">
+        <iframe title="Map — Ladokolla, Pigadia, Karpathos" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Ladokolla%2C%20Apodimon%20Karpathion%2C%20Karpathos%2085700&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo"><span class="flame">🔥</span>LADO<b>KOLLA</b></a>
+        <p>The Greek Lamb House of Karpathos. Charcoal-grilled meat served the traditional way — on the paper, in the middle of the table, made for sharing.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Ladokolla+Karpathos" target="_blank" rel="noopener">Apodimon Karpathion, Pigadia</a></li>
+          <li><a href="tel:+306988591719">698 859 1719</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook — Ladokolla Karpathos</a></li>
+          <li>Open daily · until 11 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Ladokolla · Karpathos. All rights reserved.</span>
+      <span>Made with <span class="heart">♥</span> &amp; a lot of charcoal</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">↑</button>
+<a class="call-fab" href="tel:+306988591719"><span class="ring">📞</span> Call us</a>
+
+<script>
+(function(){
+'use strict';
+var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Preloader */
+window.addEventListener('load', function(){
+  setTimeout(function(){ document.getElementById('preloader').classList.add('done'); }, 500);
+});
+setTimeout(function(){ document.getElementById('preloader').classList.add('done'); }, 3200); // failsafe
+
+/* Year */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Header + progress + toTop + hero parallax */
+var header = document.getElementById('header'),
+    progress = document.getElementById('progress'),
+    toTop = document.getElementById('toTop'),
+    heroBg = document.getElementById('heroBg'),
+    ticking = false;
+function onScroll(){
+  var y = window.scrollY,
+      h = document.documentElement.scrollHeight - innerHeight;
+  header.classList.toggle('scrolled', y > 40);
+  progress.style.width = (h > 0 ? (y/h)*100 : 0) + '%';
+  toTop.classList.toggle('show', y > 700);
+  if(!reduced && y < innerHeight) heroBg.style.transform = 'translateY(' + y*0.3 + 'px) scale(1.06)';
+  ticking = false;
+}
+window.addEventListener('scroll', function(){
+  if(!ticking){ requestAnimationFrame(onScroll); ticking = true; }
+}, {passive:true});
+onScroll();
+toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}); });
+
+/* Cursor glow */
+var glow = document.getElementById('glow');
+window.addEventListener('pointermove', function(e){
+  glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px';
+}, {passive:true});
+
+/* Mobile menu */
+var burger = document.getElementById('burger'), mm = document.getElementById('mobileMenu');
+burger.addEventListener('click', function(){
+  var open = mm.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+mm.querySelectorAll('a').forEach(function(a, i){
+  a.style.transitionDelay = (0.08 + i*0.05) + 's';
+  a.addEventListener('click', function(){
+    mm.classList.remove('open'); burger.classList.remove('open'); document.body.style.overflow='';
+  });
+});
+
+/* Reveal on scroll */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+  });
+}, {threshold:.14, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(function(el){ io.observe(el); });
+
+/* Counters */
+function animateCount(el){
+  var target = parseFloat(el.dataset.count),
+      dec = parseInt(el.dataset.dec || '0', 10),
+      dur = 1600, t0 = null;
+  function step(t){
+    if(!t0) t0 = t;
+    var p = Math.min((t - t0)/dur, 1),
+        eased = 1 - Math.pow(1-p, 3);
+    el.textContent = (target*eased).toFixed(dec);
+    if(p < 1) requestAnimationFrame(step);
+  }
+  if(reduced){ el.textContent = target.toFixed(dec); return; }
+  requestAnimationFrame(step);
+}
+var cio = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){ animateCount(en.target); cio.unobserve(en.target); }
+  });
+}, {threshold:.6});
+document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+/* Active nav link */
+var sections = ['about','signature','menu','gallery','reviews','visit'],
+    links = document.querySelectorAll('nav a.link');
+var nio = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){
+      links.forEach(function(l){ l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id); });
+    }
+  });
+}, {rootMargin:'-40% 0px -55% 0px'});
+sections.forEach(function(id){ var s = document.getElementById(id); if(s) nio.observe(s); });
+
+/* Menu tabs */
+var tabs = document.querySelectorAll('.mtab'), panels = document.querySelectorAll('.menu-panel');
+tabs.forEach(function(t){
+  t.addEventListener('click', function(){
+    tabs.forEach(function(x){ x.classList.remove('active'); });
+    panels.forEach(function(p){ p.classList.remove('active'); });
+    t.classList.add('active');
+    document.getElementById(t.dataset.panel).classList.add('active');
+  });
+});
+
+/* 3D tilt on dish cards */
+if(matchMedia('(hover:hover)').matches && !reduced){
+  document.querySelectorAll('.tilt').forEach(function(card){
+    card.addEventListener('pointermove', function(e){
+      var r = card.getBoundingClientRect(),
+          x = (e.clientX - r.left)/r.width - .5,
+          y = (e.clientY - r.top)/r.height - .5;
+      card.style.transform = 'perspective(900px) rotateY(' + x*8 + 'deg) rotateX(' + (-y*8) + 'deg) translateY(-6px)';
+    });
+    card.addEventListener('pointerleave', function(){ card.style.transform = ''; });
+  });
+}
+
+/* Gallery lightbox */
+var lb = document.getElementById('lightbox'),
+    lbImg = lb.querySelector('img'),
+    gItems = Array.prototype.slice.call(document.querySelectorAll('.g img')),
+    idx = 0;
+function openLb(i){
+  idx = (i + gItems.length) % gItems.length;
+  lbImg.src = gItems[idx].src;
+  lbImg.alt = gItems[idx].alt;
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; }
+gItems.forEach(function(img, i){ img.parentElement.addEventListener('click', function(){ openLb(i); }); });
+lb.querySelector('.x').addEventListener('click', closeLb);
+lb.querySelector('.lb-prev').addEventListener('click', function(e){ e.stopPropagation(); openLb(idx-1); });
+lb.querySelector('.lb-next').addEventListener('click', function(e){ e.stopPropagation(); openLb(idx+1); });
+lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+document.addEventListener('keydown', function(e){
+  if(!lb.classList.contains('open')) return;
+  if(e.key === 'Escape') closeLb();
+  if(e.key === 'ArrowLeft') openLb(idx-1);
+  if(e.key === 'ArrowRight') openLb(idx+1);
+});
+/* swipe in lightbox */
+var tx = null;
+lb.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; }, {passive:true});
+lb.addEventListener('touchend', function(e){
+  if(tx === null) return;
+  var dx = e.changedTouches[0].clientX - tx;
+  if(Math.abs(dx) > 50) openLb(idx + (dx < 0 ? 1 : -1));
+  tx = null;
+}, {passive:true});
+
+/* Reviews slider */
+var track = document.getElementById('revTrack'),
+    dotsWrap = document.getElementById('revDots'),
+    count = track.children.length, ri = 0, timer;
+for(var i = 0; i < count; i++){
+  var d = document.createElement('button');
+  d.className = 'rdot' + (i === 0 ? ' active' : '');
+  d.setAttribute('aria-label', 'Review ' + (i+1));
+  (function(n){ d.addEventListener('click', function(){ goRev(n); restart(); }); })(i);
+  dotsWrap.appendChild(d);
+}
+function goRev(n){
+  ri = (n + count) % count;
+  track.style.transform = 'translateX(-' + ri*100 + '%)';
+  dotsWrap.querySelectorAll('.rdot').forEach(function(dd, k){ dd.classList.toggle('active', k === ri); });
+}
+function restart(){ clearInterval(timer); if(!reduced) timer = setInterval(function(){ goRev(ri+1); }, 5200); }
+restart();
+/* swipe reviews */
+var rx = null;
+track.addEventListener('touchstart', function(e){ rx = e.touches[0].clientX; }, {passive:true});
+track.addEventListener('touchend', function(e){
+  if(rx === null) return;
+  var dx = e.changedTouches[0].clientX - rx;
+  if(Math.abs(dx) > 50){ goRev(ri + (dx < 0 ? 1 : -1)); restart(); }
+  rx = null;
+}, {passive:true});
+})();
+</script>
+</body>
+</html>
